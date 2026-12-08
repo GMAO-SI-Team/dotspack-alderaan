@@ -151,7 +151,7 @@ packages:
 
   llvm:
     externals:
-    - spec: llvm@23.1.5 ~clang +flang
+    - spec: llvm@23.1.7 ~clang +flang
       prefix: /Users/mathomp4/.homebrew/brew
       extra_attributes:
         compilers:

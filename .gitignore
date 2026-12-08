@@ -2,3 +2,4 @@ bootstrap/
 cache/
 *.lock
 packages.yaml.bak*
+*.png
