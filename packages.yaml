@@ -43,11 +43,6 @@ packages:
     - spec: cmake@4.4.5
       prefix: /Users/mathomp4/.homebrew/brew
 
-  curl:
-    externals:
-    - spec: curl@8.7.1+gssapi+ldap+nghttp2
-      prefix: /usr
-
   cvs:
     externals:
     - spec: cvs@1.12.13
